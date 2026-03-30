@@ -1,0 +1,11 @@
+[project]
+name = "nb2pdf"
+version = "0.1.0"
+description = "Jupyter Notebook to PDF AI Agent"
+requires-python = ">=3.11"
+dependencies = [
+    "reportlab>=4.0",
+    "markdown>=3.4",
+    "pygments>=2.15",
+    "pillow>=10.0",
+]
